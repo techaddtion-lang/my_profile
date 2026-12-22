@@ -454,7 +454,7 @@ export default function ScrollAnimation() {
             ].map(([number, title, description]) => (
               <a
                 key={number}
-                href="mailto:hello@orbit.studio"
+                href="mailto:spapu5449@gmail.com"
                 className="reveal group flex min-h-52 flex-col justify-between rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition hover:border-[#ff6b2c]/60 hover:bg-[#ff6b2c] hover:text-[#15100d] sm:p-8"
               >
                 <div className="flex items-start justify-between">
@@ -533,13 +533,13 @@ export default function ScrollAnimation() {
                 <br className="sm:hidden" /> noticed.
               </h2>
             </div>
-            <a href="mailto:hello@orbit.studio" className="text-xs text-white/60 transition hover:text-[#ff7a3d]">
+            <a href="mailto:spapu5449@gmail.com" className="text-xs text-white/60 transition hover:text-[#ff7a3d]">
               Three ideas. One point of view. <span className="ml-2 text-[#ff6b2c]">↗</span>
             </a>
           </div>
           <div className="mt-10 grid items-start gap-8 lg:grid-cols-12">
             <article className="reveal group lg:col-span-7">
-              <a href="mailto:hello@orbit.studio" className="relative block overflow-hidden rounded-2xl bg-[#1a100c]">
+              <a href="mailto:spapu5449@gmail.com" className="relative block overflow-hidden rounded-2xl bg-[#1a100c]">
                 <img
                   src={agencyConcept}
                   alt="Creative agency concept with a tiger and bold orange campaign imagery"
@@ -560,7 +560,7 @@ export default function ScrollAnimation() {
             </article>
             <div className="grid gap-8 lg:col-span-5">
               <article className="reveal group">
-                <a href="mailto:hello@orbit.studio" className="relative block overflow-hidden rounded-2xl bg-[#f56616]">
+                <a href="mailto:spapu5449@gmail.com" className="relative block overflow-hidden rounded-2xl bg-[#f56616]">
                   <img
                     src={fitnessConcept}
                     alt="Gyroz fitness and sportswear website concept in vivid orange"
@@ -580,7 +580,7 @@ export default function ScrollAnimation() {
                 </a>
               </article>
               <article className="reveal group">
-                <a href="mailto:hello@orbit.studio" className="relative block overflow-hidden rounded-2xl bg-[#21120d]">
+                <a href="mailto:spapu5449@gmail.com" className="relative block overflow-hidden rounded-2xl bg-[#21120d]">
                   <img
                     src={aiConcept}
                     alt="WMT AI digital transformation website concept with glowing orange details"
