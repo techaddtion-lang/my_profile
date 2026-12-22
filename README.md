@@ -2,7 +2,7 @@
 
 A dark, scroll-driven creative portfolio built with React, Vite, and Tailwind CSS.
 
-![Orbit Studio homepage](screenshots/homepage.png)
+![Orbit Studio homepage](screenshots/full-page.png)
 
 ## Full-page screenshot
 
