@@ -4,6 +4,14 @@ A dark, scroll-driven creative portfolio built with React, Vite, and Tailwind CS
 
 ![Orbit Studio homepage](screenshots/homepage.png)
 
+## Full-page screenshot
+
+<details>
+<summary>View the complete page</summary>
+
+![Orbit Studio full-page screenshot](screenshots/full-page.png)
+</details>
+
 ## Run locally
 
 ```bash
