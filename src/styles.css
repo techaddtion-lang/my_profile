@@ -1,0 +1,193 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #000;
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  color: #0b0908;
+  background: #ff6b2c;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(22px) scale(0.99);
+  filter: blur(4px);
+  transition:
+    opacity 700ms ease,
+    transform 700ms cubic-bezier(0.2, 0.7, 0.2, 1),
+    filter 700ms ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0);
+}
+
+.reveal > * {
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity 550ms ease,
+    transform 550ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.reveal.is-visible > * {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal.is-visible > *:nth-child(2) {
+  transition-delay: 80ms;
+}
+
+.reveal.is-visible > *:nth-child(3) {
+  transition-delay: 150ms;
+}
+
+.reveal.is-visible > *:nth-child(4) {
+  transition-delay: 220ms;
+}
+
+.hero-copy > * {
+  opacity: 0;
+  animation: hero-text-enter 800ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.hero-copy > *:nth-child(2) {
+  animation-delay: 120ms;
+}
+
+.hero-copy > *:nth-child(3) {
+  animation-delay: 240ms;
+}
+
+@keyframes hero-text-enter {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+    filter: blur(4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+main :is(h1, h2, h3, p, a, span, strong):not(.no-hover) {
+  transition:
+    filter 240ms ease,
+    text-shadow 240ms ease;
+}
+
+main :is(h1, h2, h3, p, a, span, strong):not(.no-hover):hover {
+  filter: brightness(1.12);
+  text-shadow: 0 0 18px rgb(255 107 44 / 24%);
+}
+
+main :is(img, video):not(.no-hover) {
+  transition: transform 650ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+main :is(img, video):not(.no-hover):hover {
+  transform: scale(1.035);
+}
+
+main .group:hover :is(img, video):not(.no-hover) {
+  transform: scale(1.045);
+}
+
+.hobby-film {
+  position: relative;
+}
+
+.hobby-film__frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  animation: hobby-film-frame 9s ease-in-out infinite both;
+}
+
+.hobby-film__frame--2 {
+  animation-delay: 3s;
+}
+
+.hobby-film__frame--3 {
+  animation-delay: 6s;
+}
+
+@keyframes hobby-film-frame {
+  0%,
+  31% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  36%,
+  100% {
+    opacity: 0;
+    transform: scale(1.04);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hobby-film__frame {
+    animation: none;
+  }
+
+  .hobby-film__frame--1 {
+    opacity: 1;
+  }
+
+  .reveal,
+  .reveal.is-visible,
+  .reveal > *,
+  .reveal.is-visible > * {
+    opacity: 1;
+    filter: none;
+    transform: none;
+    transition: none;
+  }
+
+  .hero-copy > * {
+    opacity: 1;
+    animation: none;
+    filter: none;
+    transform: none;
+  }
+
+  main :is(h1, h2, h3, p, a, span, strong, img, video):not(.no-hover),
+  main :is(h1, h2, h3, p, a, span, strong, img, video):not(.no-hover):hover {
+    filter: none;
+    text-shadow: none;
+    transform: none;
+    transition: none;
+  }
+}
